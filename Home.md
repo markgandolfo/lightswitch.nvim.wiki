@@ -1,7 +1,8 @@
 # LightSwitch.nvim
 
 A simple and elegant Neovim plugin that provides a UI for toggling various options using the `nui.nvim` library.
-[Screencast from 2025-06-05 13-03-28.webm](https://github.com/user-attachments/assets/1148ab76-718c-4d25-b182-19bf2f6cd675)
+
+![output](https://github.com/user-attachments/assets/ed0f0bf1-afb5-4ca7-a4bc-9f808c24ca7f)
 
 ## Features
 
