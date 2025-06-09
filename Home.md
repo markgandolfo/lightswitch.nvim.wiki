@@ -2,7 +2,7 @@
 
 A simple and elegant Neovim plugin that provides a UI for toggling various options using the `nui.nvim` library.
 
-![output](https://github.com/user-attachments/assets/ed0f0bf1-afb5-4ca7-a4bc-9f808c24ca7f)
+[lightswitch.nvim.webm](https://github.com/user-attachments/assets/5a560a88-cdb4-4912-8d8d-981923af98ec)
 
 ## Features
 
